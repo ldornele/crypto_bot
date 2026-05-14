@@ -1,0 +1,18 @@
+# Pre-commit configuration for crypto-bot-v2
+# Secret scanning using LeakTK
+#
+# Setup:
+#   make install-hooks
+#
+# See: https://pre-commit.com/
+
+repos:
+  - repo: https://github.com/leaktk/leaktk.git
+    # We recommend pinning by commit. Run this command to get the latest
+    # revision:
+    #
+    #   git ls-remote https://github.com/leaktk/leaktk.git refs/tags/v*  | tail -n 1
+    #
+    rev: f9468ba58c786f53e5e8c093f81925e10bfaf67e
+    hooks:
+      - id: leaktk.git.pre-commit
