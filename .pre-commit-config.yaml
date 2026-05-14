@@ -13,6 +13,6 @@ repos:
     #
     #   git ls-remote https://github.com/leaktk/leaktk.git refs/tags/v*  | tail -n 1
     #
-    rev: f9468ba58c786f53e5e8c093f81925e10bfaf67e
+    rev: v0.3.2
     hooks:
       - id: leaktk.git.pre-commit
